@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <h1>Confere aí</h1>
+        <nav>
+            <a href="#">Inicio</a>
+        </nav>
+    </header>
+    <main>
+        <h2>Descubra a verdade passando o mouse</h2>
+        <article>
+            <div>
+                <div>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiw2Y3NHGgiY7QjoUoxrmwYFB0Rv6KvhwOorewXDSJQA&s=10" alt="Monokuma"
+
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.cabecalho {
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cartao {
+    width: 260px;
+    height: 200px;
+}
+
+.cartao-imagem {
+    width: 100%;
+}
